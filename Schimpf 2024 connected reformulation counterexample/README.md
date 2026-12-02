@@ -147,8 +147,29 @@ give the term-by-term Laurent calculation.
 - `schimpf_counterexample/`: Python implementation
 - `tests/`: Python tests
 - `results/`: exact generated certificates
+- `extended_checks/`: second, independent set of exact checks (pure Python)
 - `.github/workflows/`: continuous verification
 - `docs/REPRODUCIBILITY.md`: detailed reproduction information
+
+## Extended checks (added in version 1.1.0)
+
+The folder `extended_checks/` contains a second, independent set of exact
+computations in pure Python (standard library only). It does not use the two
+implementations described above. It recomputes the calculation above from the
+definition of the box configurations, and it extends it in three directions:
+
+- arbitrary Calabi--Yau weights \((s_1,s_2,s_3)\), \(s_1+s_2+s_3=0\), and the
+  insertions at all three fixed points: in class \(2[C_1]+[C_2]\) the
+  connected coefficient of \(\tau_1([v])\) is
+  \(s_2s_3^2\,p^2/((p-1)(p+1)^3)\), which is the series above at weights
+  \((1,2,-3)\);
+- the classes \(a[C_1]+b[C_2]\) with \(a\ne b\), including every identity used
+  in the proof of the closed formula for the classes \(a[C_1]+[C_2]\);
+- the bound \(m\le\max(a,b)\) on the orders of the roots of unity \(-p\) at
+  which poles occur.
+
+See `extended_checks/README.md` for the list of scripts, what each one checks,
+and which statements are proved in the paper and which are computations.
 
 ## Citation
 
