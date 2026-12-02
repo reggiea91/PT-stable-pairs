@@ -1,0 +1,17 @@
+PASS  P_{lam|0} = prod 1/(1-t^h) for all |lam| <= 6
+PASS  P_{lam|(1)} = P_{lam|0} t^{lam_1} phi_lam for all |lam| <= 5
+PASS  P_lam = P_lam'
+PASS  A_{lam|(1)} = -(t/(1-t)) phi_lam A_{lam|0}  (|lam|<=5)
+PASS  n_0(lam,(1)) = f(lam) + 1 - lam_1
+PASS  Z^(0) = prod_k (1 - Q t^k)^k through Q^6
+PASS  <phi> = (1-Q)/(1-t)
+PASS  Cov(phi, X) = -tQ/(1-t)^2  (no terms of degree >= 2)
+PASS  Cov(phi, |lam|) = -Q/(1-t)
+PASS  Cov(phi, Y)[Q^a] = t^{a-1}/((1-t^{a-1})(1-t^a)) for 2 <= a <= 6, and -t/(1-t)^2 for a = 1
+PASS  a=2: s2^2 s3 coefficient 0, s2 s3^2 coefficient -t^a/((1-t)(1-t^(a-1))(1-t^a))
+PASS  a=3: s2^2 s3 coefficient 0, s2 s3^2 coefficient -t^a/((1-t)(1-t^(a-1))(1-t^a))
+PASS  a=4: s2^2 s3 coefficient 0, s2 s3^2 coefficient -t^a/((1-t)(1-t^(a-1))(1-t^a))
+PASS  a=5: s2^2 s3 coefficient 0, s2 s3^2 coefficient -t^a/((1-t)(1-t^(a-1))(1-t^a))
+PASS  a=6: s2^2 s3 coefficient 0, s2 s3^2 coefficient -t^a/((1-t)(1-t^(a-1))(1-t^a))
+PASS  Z^(1)/Z^(0) = -(t/(1-t)^2)(1-Q) through Q^5
+ALL PROOF CHECKS PASSED
